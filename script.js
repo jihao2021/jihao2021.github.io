@@ -68,7 +68,7 @@ if (slides.length > 1) {
 }
 
 const latestBlogCard = document.querySelector("[data-blog-latest]");
-const latestFinanceBanner = document.querySelector("[data-finance-latest]");
+const latestFinanceLink = document.querySelector("[data-finance-news]");
 
 const renderLatestPostCard = (card, post, options) => {
   if (!card || !post) {
@@ -125,7 +125,7 @@ if (latestBlogCard) {
     });
 }
 
-if (latestFinanceBanner) {
+if (latestFinanceLink) {
   fetch("blog/data/latest.json", { cache: "no-store" })
     .then((response) => {
       if (!response.ok) {
@@ -135,9 +135,8 @@ if (latestFinanceBanner) {
       return response.json();
     })
     .then((post) => {
-      const link = latestFinanceBanner.querySelector("a");
-      if (link && post.url) {
-        link.href = `${post.url}#finance-title`;
+      if (post.url) {
+        latestFinanceLink.href = `${post.url}#finance-title`;
       }
     })
     .catch(() => {});

@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8V8TMW9VEZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8V8TMW9VEZ');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="美联储入门自学指南：从组织结构、政策工具和 FOMC 会议流程，到政策如何影响债券、股票、美元与黄金。">
+  <meta name="theme-color" content="#0d513d">
+  <link rel="icon" href="data:,">
+  <title>美联储入门自学指南 | Transformer Lab Finance</title>
+  <link rel="stylesheet" href="../styles.css?v=20261214-fed-guide">
+  <script src="../script.js?v=20261214-fed-guide" defer></script>
+</head>
+<body class="finance-guide-page">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header" data-header>
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="../#top" aria-label="Transformer Lab 首页">
+        <span class="brand-mark">TL</span>
+        <span>
+          <strong>Transformer Lab</strong>
+          <small>Finance learning notes</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span class="sr-only">打开或关闭导航</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="site-menu">
+        <a href="../#top">Home</a>
+        <a href="#overview">概览</a>
+        <a href="#structure">组织</a>
+        <a href="#tools">工具</a>
+        <a href="#transmission">市场传导</a>
+        <a href="#snapshot">2026 快照</a>
+        <a href="../blog/">AI Blog</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="finance-hero section-band" aria-labelledby="guide-title">
+      <div class="finance-hero-inner">
+        <div class="finance-hero-copy">
+          <p class="eyebrow">Transformer Lab · Finance</p>
+          <h1 id="guide-title">美联储入门<br>自学指南</h1>
+          <p class="finance-hero-lede">
+            从“它是什么”一路读到“它怎样改变市场”。这是一份面向初学者的网页课程，
+            用一条清晰路径串起美联储的使命、组织、政策工具、FOMC 沟通和市场传导。
+          </p>
+          <div class="finance-hero-actions" aria-label="指南操作">
+            <a class="button finance-button" href="#start">开始阅读</a>
+            <a class="button secondary" href="#snapshot">查看最新政策快照</a>
+          </div>
+          <p class="guide-meta"><time datetime="2026-12-14">更新于 2026 年 12 月 14 日</time> · Hao Ji</p>
+        </div>
+
+        <aside class="policy-snapshot" aria-label="当前政策摘要">
+          <p class="snapshot-label">Current policy snapshot</p>
+          <div class="snapshot-rate">
+            <span>联邦基金利率目标区间</span>
+            <strong>4.00–4.25%</strong>
+            <small>2026 年 12 月 10 日起</small>
+          </div>
+          <dl class="snapshot-facts">
+            <div>
+              <dt>主席</dt>
+              <dd>Kevin Warsh</dd>
+            </div>
+            <div>
+              <dt>通胀目标</dt>
+              <dd>2% PCE</dd>
+            </div>
+            <div>
+              <dt>下次例会</dt>
+              <dd>2027.01.26–27</dd>
+            </div>
+          </dl>
+          <p class="snapshot-note">政策数字会变化。本页把时点数据与长期原理分开呈现。</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="finance-reading-shell" id="start">
+      <aside class="finance-toc" aria-label="本页目录">
+        <p class="toc-title">学习路径</p>
+        <ol>
+          <li><a href="#overview">认识美联储</a></li>
+          <li><a href="#history">历史沿革</a></li>
+          <li><a href="#structure">组织结构</a></li>
+          <li><a href="#tools">货币政策工具</a></li>
+          <li><a href="#meeting">FOMC 会议与沟通</a></li>
+          <li><a href="#transmission">政策如何影响市场</a></li>
+          <li><a href="#snapshot">2026 政策快照</a></li>
+          <li><a href="#glossary">关键术语</a></li>
+          <li><a href="#resources">学习资源</a></li>
+        </ol>
+        <div class="toc-progress" aria-hidden="true">
+          <span></span>
+        </div>
+        <p class="toc-disclaimer">教育用途，不构成投资建议。</p>
+      </aside>
+
+      <article class="finance-article">
+        <section class="guide-section" id="overview" aria-labelledby="overview-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">01</span>
+            <div>
+              <p class="eyebrow">What it is</p>
+              <h2 id="overview-title">认识美联储</h2>
+            </div>
+          </div>
+          <p class="section-lede">
+            美联储（Federal Reserve System，简称 Fed）是美国的中央银行。它通过短期利率、
+            资产负债表和沟通影响金融条件，进而影响消费、投资、就业与通胀。
+          </p>
+          <div class="mandate-panel">
+            <div>
+              <span>双重使命 · 之一</span>
+              <strong>最大化就业</strong>
+              <p>让就业达到在价格稳定条件下可以持续的最高水平。</p>
+            </div>
+            <div>
+              <span>双重使命 · 之二</span>
+              <strong>物价稳定</strong>
+              <p>以长期 2% 的 PCE 通胀率为明确目标。</p>
+            </div>
+          </div>
+          <p>
+            美联储由国会在 1913 年依据《联邦储备法》设立。法律还提到“适度的长期利率”；
+            在实践中，这通常与最大化就业和物价稳定共同实现。它在政策操作上保持独立，
+            但仍向国会负责，主席定期提交货币政策报告并作证。
+          </p>
+
+          <div class="function-grid" aria-label="美联储四项核心职能">
+            <article>
+              <span>01</span>
+              <h3>货币政策</h3>
+              <p>设定联邦基金利率目标区间，并管理资产负债表。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>金融稳定</h3>
+              <p>监测系统性风险，在危机时提供流动性支持。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>银行监管</h3>
+              <p>监督重要金融机构，进行压力测试并保护金融体系安全。</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>支付系统</h3>
+              <p>运营和监督 Fedwire、FedNow 等支付清算基础设施。</p>
+            </article>
+          </div>
+
+          <aside class="guide-callout">
+            <strong>为什么全球投资者都关注美联储？</strong>
+            <p>美元是核心储备货币，美债是全球定价基准。美联储改变美元资金价格时，影响会沿着利率、汇率和风险偏好扩散到全球市场。</p>
+          </aside>
+        </section>
+
+        <section class="guide-section" id="history" aria-labelledby="history-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">02</span>
+            <div>
+              <p class="eyebrow">How it evolved</p>
+              <h2 id="history-title">历史沿革</h2>
+            </div>
+          </div>
+          <p class="section-lede">美联储的重大转变几乎都由危机推动。每次冲击，都让它的政策框架或工具箱发生变化。</p>
+          <div class="fed-timeline">
+            <article>
+              <time>1913</time>
+              <div>
+                <h3>《联邦储备法》签署</h3>
+                <p>1907 年银行恐慌之后，美国建立中央银行体系。</p>
+              </div>
+            </article>
+            <article>
+              <time>1933–1935</time>
+              <div>
+                <h3>FOMC 现代形式确立</h3>
+                <p>大萧条的教训推动货币政策权力更集中、制度更清晰。</p>
+              </div>
+            </article>
+            <article>
+              <time>1951</time>
+              <div>
+                <h3>财政部—美联储协议</h3>
+                <p>美联储不再为国债压低利率，获得更明确的货币政策独立性。</p>
+              </div>
+            </article>
+            <article>
+              <time>1977</time>
+              <div>
+                <h3>双重使命写入法律</h3>
+                <p>最大化就业、物价稳定和适度长期利率成为法定目标。</p>
+              </div>
+            </article>
+            <article>
+              <time>1979–1987</time>
+              <div>
+                <h3>沃尔克抗击高通胀</h3>
+                <p>政策利率一度接近 20%，以严重衰退为代价重建央行信誉。</p>
+              </div>
+            </article>
+            <article>
+              <time>2008–2014</time>
+              <div>
+                <h3>零利率与量化宽松</h3>
+                <p>金融危机开启大规模资产购买等非常规货币政策时代。</p>
+              </div>
+            </article>
+            <article>
+              <time>2020</time>
+              <div>
+                <h3>疫情应急工具全面展开</h3>
+                <p>利率降至零、实施无上限 QE，并推出多项紧急贷款工具。</p>
+              </div>
+            </article>
+            <article>
+              <time>2022–2023</time>
+              <div>
+                <h3>11 次加息共 525 个基点</h3>
+                <p>为应对四十年来最严重的通胀，美联储快速加息并启动 QT。</p>
+              </div>
+            </article>
+            <article>
+              <time>2024–2026</time>
+              <div>
+                <h3>先降息，后重新收紧</h3>
+                <p>通胀回落后累计降息 175 个基点；2026 年能源冲击下又两次加息。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="guide-section" id="structure" aria-labelledby="structure-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">03</span>
+            <div>
+              <p class="eyebrow">Who decides</p>
+              <h2 id="structure-title">组织结构：谁决定利率</h2>
+            </div>
+          </div>
+          <p class="section-lede">美联储是“华盛顿理事会 + 12 家地区联储”的联邦制结构。两者共同组成 FOMC。</p>
+
+          <div class="fed-org-chart" aria-label="美联储组织结构图">
+            <article class="org-card org-card-primary">
+              <p>利率由 12 票决定</p>
+              <h3>联邦公开市场委员会（FOMC）</h3>
+              <span>7 名理事 + 纽约联储行长 + 4 名轮值地区联储行长</span>
+            </article>
+            <div class="org-branches" aria-hidden="true"><span></span><span></span></div>
+            <div class="org-lower-grid">
+              <article class="org-card">
+                <p>华盛顿</p>
+                <h3>理事会</h3>
+                <ul>
+                  <li>7 个席位，均有 FOMC 投票权</li>
+                  <li>理事任期 14 年且相互错开</li>
+                  <li>主席、副主席任期 4 年</li>
+                </ul>
+              </article>
+              <article class="org-card">
+                <p>全美 12 个地区</p>
+                <h3>地区联储银行</h3>
+                <ul>
+                  <li>纽约联储行长永久投票</li>
+                  <li>其余 11 位行长轮流占 4 票</li>
+                  <li>未投票者也参会并提交预测</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="structure-notes">
+            <article>
+              <span>主席的票</span>
+              <strong>只有 1 票</strong>
+              <p>影响力主要来自设定议程、对外沟通和凝聚共识。</p>
+            </article>
+            <article>
+              <span>现任主席</span>
+              <strong>Kevin Warsh</strong>
+              <p>2026 年 5 月 22 日就任；曾于 2006–2011 年担任美联储理事。</p>
+            </article>
+            <article>
+              <span>纽约联储</span>
+              <strong>永久席位</strong>
+              <p>纽约联储行长传统上兼任 FOMC 副主席。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="guide-section" id="tools" aria-labelledby="tools-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">04</span>
+            <div>
+              <p class="eyebrow">Policy toolkit</p>
+              <h2 id="tools-title">货币政策工具</h2>
+            </div>
+          </div>
+          <p class="section-lede">
+            FOMC 先设定联邦基金利率目标区间，再用管理利率和公开市场操作把隔夜市场利率维持在区间内。
+          </p>
+
+          <div class="rate-corridor" aria-label="利率走廊示意">
+            <div class="corridor-top">
+              <span>上沿附近</span>
+              <strong>SRF / 贴现窗口 4.25%</strong>
+              <p>为合格机构提供流动性，限制短期融资利率过度上冲。</p>
+            </div>
+            <div class="corridor-market">
+              <span>目标区间</span>
+              <strong>联邦基金利率 4.00–4.25%</strong>
+              <p>银行间无抵押隔夜拆借利率的政策目标。</p>
+            </div>
+            <div class="corridor-bottom">
+              <span>地板</span>
+              <strong>ON RRP 4.00%</strong>
+              <p>向货币基金等非银对手方提供隔夜安全收益。</p>
+            </div>
+          </div>
+
+          <div class="table-scroll" role="region" aria-label="政策工具表" tabindex="0">
+            <table class="guide-table">
+              <thead>
+                <tr>
+                  <th scope="col">工具</th>
+                  <th scope="col">作用机制</th>
+                  <th scope="col">2026-12-14 时点</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">联邦基金利率目标区间</th>
+                  <td>政策立场的核心信号，锚定银行间隔夜拆借利率。</td>
+                  <td><strong>4.00–4.25%</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">准备金余额利率（IORB）</th>
+                  <td>银行把准备金存在美联储所获得的利率，是控制短端利率的主要工具。</td>
+                  <td><strong>4.15%</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">隔夜逆回购（ON RRP）</th>
+                  <td>向货币基金等机构提供隔夜投资选择，形成市场利率的补充地板。</td>
+                  <td><strong>4.00%</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">贴现窗口（一级信贷）</th>
+                  <td>银行直接向地区联储借款，承担最后贷款人功能。</td>
+                  <td><strong>4.25%</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">常备回购便利（SRF）</th>
+                  <td>合格机构以国债等证券换取现金，缓冲回购市场利率压力。</td>
+                  <td><strong>4.25%</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">QE / QT</th>
+                  <td>买入或减少持有国债和 MBS，影响准备金、期限溢价与长端利率。</td>
+                  <td>维持“充裕准备金”</td>
+                </tr>
+                <tr>
+                  <th scope="row">前瞻指引</th>
+                  <td>用声明、经济预测、点阵图和讲话引导市场对未来政策的预期。</td>
+                  <td>数据依赖，不是承诺</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <aside class="guide-callout guide-callout-green">
+            <strong>从“稀缺准备金”到“充裕准备金”</strong>
+            <p>2008 年以前，美联储主要通过少量买卖国债调节准备金稀缺程度。如今准备金充裕，政策执行更多依赖 IORB、ON RRP 等管理利率。</p>
+          </aside>
+        </section>
+
+        <section class="guide-section" id="meeting" aria-labelledby="meeting-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">05</span>
+            <div>
+              <p class="eyebrow">Decision cycle</p>
+              <h2 id="meeting-title">FOMC 会议与沟通</h2>
+            </div>
+          </div>
+          <p class="section-lede">FOMC 通常每年举行 8 次例会。一次会议不是一个时点，而是一条连续的信息链。</p>
+
+          <ol class="meeting-sequence">
+            <li>
+              <span>01</span>
+              <div>
+                <h3>褐皮书</h3>
+                <p>会前约两周发布，汇总 12 个地区的企业、就业和价格观察。</p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h3>静默期</h3>
+                <p>官员暂停公开讨论货币政策，减少临近会议的信息噪音。</p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h3>政策声明 · 14:00 ET</h3>
+                <p>公布利率决定、经济评估、投票结果和措辞变化。</p>
+              </div>
+            </li>
+            <li>
+              <span>04</span>
+              <div>
+                <h3>执行说明</h3>
+                <p>同时列出 IORB、ON RRP、SRF 与交易台指令的具体数字。</p>
+              </div>
+            </li>
+            <li>
+              <span>05</span>
+              <div>
+                <h3>主席发布会 · 14:30 ET</h3>
+                <p>记者问答经常重新定义声明，市场可能在此阶段反转。</p>
+              </div>
+            </li>
+            <li>
+              <span>06</span>
+              <div>
+                <h3>SEP 与点阵图</h3>
+                <p>通常在 3、6、9、12 月公布。它是参与者的条件预测，不是政策承诺。</p>
+              </div>
+            </li>
+            <li>
+              <span>07</span>
+              <div>
+                <h3>会议纪要</h3>
+                <p>约三周后公布，解释分歧、风险权衡和声明未写出的讨论。</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="guide-section" id="transmission" aria-labelledby="transmission-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">06</span>
+            <div>
+              <p class="eyebrow">Market transmission</p>
+              <h2 id="transmission-title">政策如何影响市场</h2>
+            </div>
+          </div>
+          <p class="section-lede">
+            市场交易的不是“加息或降息”这四个字，而是<strong>实际结果与事前预期的差</strong>。
+            完全被定价的加息，反应可能很小；措辞或点阵图的意外，反而可能引发大幅波动。
+          </p>
+
+          <div class="transmission-flow" aria-label="货币政策传导路径">
+            <div><span>1</span><strong>政策利率与指引</strong></div>
+            <div><span>2</span><strong>短端利率与预期</strong></div>
+            <div><span>3</span><strong>长债、美元、信用</strong></div>
+            <div><span>4</span><strong>资产价格与融资成本</strong></div>
+            <div><span>5</span><strong>消费、投资、就业、通胀</strong></div>
+          </div>
+          <p class="flow-caption">金融市场往往在几秒内反应；对实体经济的最大影响通常要经过多个季度。</p>
+
+          <div class="asset-reaction-grid">
+            <article>
+              <p>美债</p>
+              <h3>偏鹰意外 → 收益率上升</h3>
+              <span>短端通常更敏感；观察 2 年期和 2s10s 曲线。</span>
+            </article>
+            <article>
+              <p>美股</p>
+              <h3>偏鹰意外 → 估值承压</h3>
+              <span>高估值成长股和小盘股通常对折现率更敏感。</span>
+            </article>
+            <article>
+              <p>美元</p>
+              <h3>偏鹰意外 → 往往走强</h3>
+              <span>利差扩大可能吸引资金；观察 DXY 与美元兑日元。</span>
+            </article>
+            <article>
+              <p>黄金</p>
+              <h3>偏鹰意外 → 往往承压</h3>
+              <span>实际利率上升会提高持有无息资产的机会成本。</span>
+            </article>
+            <article>
+              <p>波动率</p>
+              <h3>会前上升，会后可能回落</h3>
+              <span>关注 VIX、MOVE 与会议当周期权的隐含波动。</span>
+            </article>
+          </div>
+
+          <div class="fomc-checklist">
+            <div>
+              <p class="eyebrow">Before</p>
+              <h3>会前</h3>
+              <ul>
+                <li>先看期货市场隐含的利率概率。</li>
+                <li>记录市场基准预期，避免只看新闻标题。</li>
+                <li>识别声明、点阵图和发布会中最可能的意外。</li>
+              </ul>
+            </div>
+            <div>
+              <p class="eyebrow">During</p>
+              <h3>会中</h3>
+              <ul>
+                <li>先看决定与投票，再逐字比较声明。</li>
+                <li>季度会议对比点阵图与市场定价。</li>
+                <li>发布会重点听通胀、就业和资产负债表措辞。</li>
+              </ul>
+            </div>
+            <div>
+              <p class="eyebrow">After</p>
+              <h3>会后</h3>
+              <ul>
+                <li>观察利率、美元和风险资产是否同向确认。</li>
+                <li>持有期权时考虑隐含波动率回落。</li>
+                <li>把 CPI、PCE、非农等后续数据重新放回政策路径。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="guide-section snapshot-section" id="snapshot" aria-labelledby="snapshot-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">07</span>
+            <div>
+              <p class="eyebrow">As of December 14, 2026</p>
+              <h2 id="snapshot-title">2026 政策快照</h2>
+            </div>
+          </div>
+          <p class="section-lede">
+            2026 年 9 月和 12 月，美联储连续两次加息 25 个基点，把目标区间提高到 4.00–4.25%。
+            这是自 2023 年以来首次重新收紧政策。
+          </p>
+
+          <div class="snapshot-metrics">
+            <article>
+              <span>当前目标区间</span>
+              <strong>4.00–4.25%</strong>
+            </article>
+            <article>
+              <span>2026 年加息</span>
+              <strong>50 bp</strong>
+            </article>
+            <article>
+              <span>12 月投票</span>
+              <strong>12–0</strong>
+            </article>
+            <article>
+              <span>2027 年底点阵图中位数</span>
+              <strong>4.6%</strong>
+            </article>
+          </div>
+
+          <div class="table-scroll" role="region" aria-label="2026 年 FOMC 决策表" tabindex="0">
+            <table class="guide-table decision-table">
+              <thead>
+                <tr>
+                  <th scope="col">会议</th>
+                  <th scope="col">决定</th>
+                  <th scope="col">目标区间</th>
+                  <th scope="col">投票</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">12 月 9 日</th>
+                  <td>加息 25 bp</td>
+                  <td>4.00–4.25%</td>
+                  <td>12–0</td>
+                </tr>
+                <tr>
+                  <th scope="row">9 月 16 日</th>
+                  <td>加息 25 bp</td>
+                  <td>3.75–4.00%</td>
+                  <td>12–0</td>
+                </tr>
+                <tr>
+                  <th scope="row">7 月 29 日</th>
+                  <td>维持不变</td>
+                  <td>3.50–3.75%</td>
+                  <td>9–3，三人主张加息</td>
+                </tr>
+                <tr>
+                  <th scope="row">1 月 28 日</th>
+                  <td>维持不变</td>
+                  <td>3.50–3.75%</td>
+                  <td>10–2，两人主张降息</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="policy-context-grid">
+            <article>
+              <h3>为什么重新加息</h3>
+              <p>能源等供给冲击推动通胀再次加速，FOMC 强调要让通胀更及时地回到 2% 目标。</p>
+            </article>
+            <article>
+              <h3>12 月经济判断</h3>
+              <p>经济活动强劲扩张，国内支出有韧性，生产率和资本投资强劲；通胀仍然偏高。</p>
+            </article>
+            <article>
+              <h3>点阵图路径</h3>
+              <p>2027 年底联邦基金利率中位数为 4.6%，约对应 4.50–4.75%；2028 年中位数为 4.1%。</p>
+            </article>
+            <article>
+              <h3>下一次会议</h3>
+              <p>下一次例会暂定于 2027 年 1 月 26–27 日举行，最终日期以美联储会议日历为准。</p>
+            </article>
+          </div>
+
+          <aside class="guide-callout guide-callout-warning">
+            <strong>时点提醒</strong>
+            <p>本节是 2026 年 12 月 14 日的政策快照。利率、工具参数与会议安排可能变化；使用前请核对美联储最新声明和执行说明。</p>
+          </aside>
+        </section>
+
+        <section class="guide-section" id="glossary" aria-labelledby="glossary-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">08</span>
+            <div>
+              <p class="eyebrow">Vocabulary</p>
+              <h2 id="glossary-title">关键术语</h2>
+            </div>
+          </div>
+          <dl class="glossary-grid">
+            <div>
+              <dt>鹰派 / 鸽派</dt>
+              <dd>更偏向收紧政策抗通胀 / 更偏向宽松政策支持就业。</dd>
+            </div>
+            <div>
+              <dt>基点（bp）</dt>
+              <dd>0.01 个百分点；25 bp 等于 0.25 个百分点。</dd>
+            </div>
+            <div>
+              <dt>中性利率（r*）</dt>
+              <dd>理论上既不刺激、也不抑制经济活动的实际利率水平。</dd>
+            </div>
+            <div>
+              <dt>核心 PCE</dt>
+              <dd>剔除食品和能源的个人消费支出价格指数。</dd>
+            </div>
+            <div>
+              <dt>点阵图</dt>
+              <dd>每位 FOMC 参与者对未来适当政策利率的匿名预测。</dd>
+            </div>
+            <div>
+              <dt>QE / QT</dt>
+              <dd>量化宽松（扩表买债）/ 量化紧缩（缩减资产持有）。</dd>
+            </div>
+            <div>
+              <dt>充裕准备金</dt>
+              <dd>准备金足够多，主要通过管理利率控制短端市场利率的框架。</dd>
+            </div>
+            <div>
+              <dt>前瞻指引</dt>
+              <dd>通过沟通影响市场对未来政策路径的预期。</dd>
+            </div>
+            <div>
+              <dt>数据依赖</dt>
+              <dd>不预设固定路径，依据每次会议前的数据、展望与风险作决定。</dd>
+            </div>
+            <div>
+              <dt>SOFR</dt>
+              <dd>担保隔夜融资利率，已取代 LIBOR 成为重要美元基准利率。</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="guide-section" id="resources" aria-labelledby="resources-title">
+          <div class="guide-section-heading">
+            <span class="chapter-number">09</span>
+            <div>
+              <p class="eyebrow">Keep learning</p>
+              <h2 id="resources-title">学习资源与官方来源</h2>
+            </div>
+          </div>
+          <p class="section-lede">优先阅读第一手资料。下面的链接足以支持持续跟踪，而不必依赖二手标题。</p>
+          <div class="resource-grid">
+            <a href="https://www.federalreserve.gov/aboutthefed/the-fed-explained.htm">
+              <span>入门</span>
+              <strong>The Fed Explained</strong>
+              <p>美联储官方概览，涵盖使命、组织、政策与支付系统。</p>
+            </a>
+            <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">
+              <span>会议</span>
+              <strong>FOMC 日历与历史文件</strong>
+              <p>查找声明、纪要、SEP、发布会和未来会议安排。</p>
+            </a>
+            <a href="https://fred.stlouisfed.org/">
+              <span>数据</span>
+              <strong>FRED</strong>
+              <p>自己绘制联邦基金利率、PCE、失业率和收益率曲线。</p>
+            </a>
+            <a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html">
+              <span>定价</span>
+              <strong>CME FedWatch</strong>
+              <p>查看利率期货隐含的 FOMC 决策概率。</p>
+            </a>
+          </div>
+
+          <div class="official-sources">
+            <h3>本页时点数据的官方依据</h3>
+            <ul>
+              <li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">2026 年 12 月 9 日 FOMC 声明</a></li>
+              <li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm">2026 年 12 月 9 日执行说明</a></li>
+              <li><a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">2026 年 12 月经济预测摘要（SEP）</a></li>
+              <li><a href="https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm">Kevin Warsh 官方简介</a></li>
+              <li><a href="https://www.federalreserve.gov/faqs/about_12593.htm">美联储组织结构</a></li>
+              <li><a href="https://www.federalreserve.gov/monetarypolicy/policytools.htm">货币政策工具</a></li>
+            </ul>
+          </div>
+
+          <p class="education-note">
+            <strong>说明：</strong>本页用于金融教育与自学，不构成证券、期货、外汇或其他投资建议。
+            市场的实际反应取决于预期、估值、流动性和当时的宏观环境，常见模式并不是必然结果。
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Transformer Lab</strong>
+      <p>Transform research into real life.</p>
+    </div>
+    <div class="footer-links">
+      <a href="../#top">Home</a>
+      <a href="./">Finance</a>
+      <a href="../blog/">AI Blog</a>
+      <a href="../#contact">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
